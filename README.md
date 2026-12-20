@@ -120,13 +120,13 @@ The project uses employee, department, and expense information, including:
 ## Project Screenshots
 
 ### Executive Summary
-![Executive Summary_1](Executive%20Summary.png)
+![Executive Summary_1](Executive%20Summary_1.png)
 
 ### Expense Analysis
-![Expense Analysis_1](Expense%20Analysis.png)
+![Expense Analysis_1](Expense%20Analysis_1.png)
 
 ### Management Dashboard
-![Management Dashboard_1](Management%20Dashboard.png)
+![Management Dashboard_1](Management%20Dashboard_1.png)
 
 ## Skills Demonstrated
 
